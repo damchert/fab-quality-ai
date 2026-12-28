@@ -1,0 +1,22 @@
+{
+  "project": "SECOM Fab Quality System",
+  "seed": 42,
+  "python_version": "3.11.9",
+  "sklearn_version": "1.9.1",
+  "shap_version": "0.51.0",
+  "n_features_raw": 590,
+  "n_features_selected": 200,
+  "best_params": {
+    "max_depth": 8,
+    "k_features": 200,
+    "imputer_strategy": "mean",
+    "threshold": 0.19
+  },
+  "top5_ui_sensors": [
+    "103",
+    "59",
+    "33",
+    "247",
+    "213"
+  ]
+}
