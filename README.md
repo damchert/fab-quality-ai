@@ -30,14 +30,4 @@
     └── summary_metrics.json               # Сводка всех метрик прогона
 ```
 
-## Запуск в Google Colab
-1. Откройте `lab18_secom_project.ipynb` в Google Colab (или через `https://colab.research.google.com/github/<ЛОГИН>/<РЕПО>/blob/main/lab18_secom_project.ipynb`).
-2. При запуске `Runtime → Run all` пакет `shap` установится автоматически; если `secom_raw.csv` ещё не загружен в Colab, появится окно выбора файла — загрузите `data/secom_raw.csv`.
-3. В разделе 9 используйте интерактивную форму `ipywidgets` для проверки партий и просмотра топ-5 SHAP-факторов.
 
-## Локальный запуск
-```bash
-python -m venv .venv
-pip install -r requirements.txt
-jupyter notebook lab18_secom_project.ipynb
-```
